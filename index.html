@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC Imóveis - As Melhores Propriedades</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- Snippet do Kommo -->
+    <script>
+      (function(w, d, s, h, id) {
+        w.id = id; w[h] = w[h] || function() {
+          (w[h].q = w[h].q || []).push(arguments)
+        };
+        var js = d.createElement(s),
+            fjs = d.getElementsByTagName(s)[0];
+        js.id = id; js.src = "https://static.kommo.com/webchat.js";
+        fjs.parentNode.insertBefore(js, fjs);
+      })(window, document, 'script', 'Kommo', 'kommo-jssdk');
+      
+      Kommo('init', { accountId: 'SUA_ACCOUNT_ID' });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cores personalizadas */
+  --color-border: hsl(44 30% 85%);
+  --color-input: hsl(44 30% 90%);
+  --color-ring: hsl(15 80% 35%);
+  --color-background: hsl(44 30% 95%);
+  --color-foreground: hsl(15 80% 25%);
+  
+  --color-primary: hsl(15 80% 35%);
+  --color-primary-foreground: hsl(44 70% 85%);
+  
+  --color-secondary: hsl(44 70% 85%);
+  --color-secondary-foreground: hsl(15 80% 35%);
+  
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(210 40% 98%);
+  
+  --color-muted: hsl(44 30% 90%);
+  --color-muted-foreground: hsl(15 80% 45%);
+  
+  --color-accent: hsl(44 70% 85%);
+  --color-accent-foreground: hsl(15 80% 35%);
+  
+  --color-popover: hsl(44 30% 98%);
+  --color-popover-foreground: hsl(15 80% 25%);
+  
+  --color-card: hsl(44 30% 98%);
+  --color-card-foreground: hsl(15 80% 25%);
+  
+  /* Paleta marrom-escuro */
+  --color-marrom-escuro-50: #FBEBEB;
+  --color-marrom-escuro-100: #F7DEDE;
+  --color-marrom-escuro-200: #E8B3B3;
+  --color-marrom-escuro-300: #D98888;
+  --color-marrom-escuro-400: #C95D5D;
+  --color-marrom-escuro-500: #BA3232;
+  --color-marrom-escuro-600: #A02B2B;
+  --color-marrom-escuro-700: #8B0000;
+  --color-marrom-escuro-800: #6B0000;
+  --color-marrom-escuro-900: #4B0000;
+  --color-marrom-escuro-950: #2B0000;
+  --color-marrom-escuro: #8B0000;
+  
+  /* Paleta dourado-claro */
+  --color-dourado-claro-50: #FFFBEB;
+  --color-dourado-claro-100: #FFF7D9;
+  --color-dourado-claro-200: #FFEEB3;
+  --color-dourado-claro-300: #FFE58C;
+  --color-dourado-claro-400: #FFDB66;
+  --color-dourado-claro-500: #D4AF37;
+  --color-dourado-claro-600: #B89730;
+  --color-dourado-claro-700: #9C7F29;
+  --color-dourado-claro-800: #806722;
+  --color-dourado-claro-900: #644F1B;
+  --color-dourado-claro-950: #483714;
+  --color-dourado-claro: #D4AF37;
+  
+  /* Border radius */
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+  
+  /* Animações */
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+
+/* Tema escuro */
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-background: hsl(222.2 84% 4.9%);
+    --color-foreground: hsl(210 40% 98%);
+    --color-card: hsl(222.2 84% 4.9%);
+    --color-card-foreground: hsl(210 40% 98%);
+    --color-popover: hsl(222.2 84% 4.9%);
+    --color-popover-foreground: hsl(210 40% 98%);
+    --color-primary: hsl(44 70% 85%);
+    --color-primary-foreground: hsl(15 80% 25%);
+    --color-secondary: hsl(217.2 32.6% 17.5%);
+    --color-secondary-foreground: hsl(210 40% 98%);
+    --color-muted: hsl(217.2 32.6% 17.5%);
+    --color-muted-foreground: hsl(215 20.2% 65.1%);
+    --color-accent: hsl(217.2 32.6% 17.5%);
+    --color-accent-foreground: hsl(210 40% 98%);
+    --color-destructive: hsl(0 62.8% 30.6%);
+    --color-destructive-foreground: hsl(210 40% 98%);
+    --color-border: hsl(217.2 32.6% 17.5%);
+    --color-input: hsl(217.2 32.6% 17.5%);
+    --color-ring: hsl(212.7 26.8% 83.9%);
+  }
+}
